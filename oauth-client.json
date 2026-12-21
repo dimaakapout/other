@@ -1,0 +1,14 @@
+{
+  "client_id": "https://raw.githubusercontent.com/dimaakapout/other/rambler-mcp-client/oauth-client.json",
+  "client_name": "Мои сервисы",
+  "redirect_uris": [
+    "http://127.0.0.1:8088/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
